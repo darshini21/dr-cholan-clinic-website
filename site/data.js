@@ -35,7 +35,7 @@ window.CLINIC = {
     ortho: {
       name: "Dr. C. Srinivasacholan",
       short: "Dr. Srinivasacholan",
-      img: "img/doc-s-portrait.webp",
+      img: "img/doc-s-office-face.webp",
       // Mon–Fri 6–10 pm; Saturday by appointment only
       schedule: [[], [[18 * 60, 22 * 60]], [[18 * 60, 22 * 60]], [[18 * 60, 22 * 60]], [[18 * 60, 22 * 60]], [[18 * 60, 22 * 60]], []],
       onRequest: [6],
